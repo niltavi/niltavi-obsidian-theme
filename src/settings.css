@@ -1,0 +1,78 @@
+/* Settings — sidebar list, card groups, separated rows */
+
+.vertical-tab-header {
+  border-inline-end: 1px solid var(--n-separator);
+}
+
+.vertical-tab-header-group-title {
+  padding: 0 10px 6px;
+  color: var(--n-muted);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.vertical-tab-nav-item {
+  padding: 7px 10px;
+  border-radius: var(--n-r-lg);
+  color: var(--n-muted);
+  font-size: 13px;
+  transition: background-color 100ms ease-out, color 100ms ease-out;
+}
+
+.vertical-tab-nav-item .vertical-tab-nav-item-icon {
+  color: inherit;
+  margin-inline-end: 10px;
+}
+
+.vertical-tab-nav-item:hover {
+  background-color: var(--n-default);
+  color: var(--n-fg);
+}
+
+body:not(.is-phone) .vertical-tab-nav-item.is-active {
+  background-color: var(--n-accent-soft);
+  color: var(--n-accent-soft-fg);
+  font-weight: 500;
+}
+
+.vertical-tab-nav-item:focus-visible {
+  box-shadow: inset var(--n-focus-ring);
+}
+
+.modal.mod-settings .vertical-tab-content {
+  background-color: var(--n-bg);
+}
+
+.setting-item-name {
+  font-weight: 500;
+}
+
+.setting-item-description {
+  color: var(--n-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.setting-item-heading .setting-item-name {
+  font-weight: 600;
+}
+
+.setting-group-filter {
+  height: 28px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: var(--n-r-3xl);
+  background-color: var(--n-default);
+  color: var(--n-muted);
+  font-weight: 500;
+}
+
+.setting-group-filter:hover {
+  background-color: var(--n-default-hover);
+  color: var(--n-fg);
+}
+
+.setting-group-filter.is-active {
+  background-color: var(--n-accent-soft);
+  color: var(--n-accent-soft-fg);
+}

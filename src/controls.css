@@ -1,0 +1,44 @@
+/* Checkbox, radio, slider */
+
+input[type="checkbox"],
+input[type="radio"] {
+  background-color: var(--n-field);
+  transition: background-color 200ms ease-out, border-color 200ms ease-out, box-shadow 150ms ease-out;
+}
+
+input[type="radio"] {
+  border-radius: 50%;
+}
+
+input[type="checkbox"]:checked,
+input[type="radio"]:checked {
+  background-color: var(--n-accent);
+  border-color: var(--n-accent);
+}
+
+input[type="checkbox"]:focus-visible,
+input[type="radio"]:focus-visible {
+  box-shadow: var(--n-focus-ring);
+}
+
+input[type="range"] {
+  width: 128px;
+  border-radius: var(--n-r-xl);
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 20px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  transition: none;
+}
+
+input[type="range"]:where(:not(:disabled))::-webkit-slider-thumb:hover,
+input[type="range"]:where(:not(:disabled))::-webkit-slider-thumb:active {
+  border-color: var(--n-accent-hover);
+}
+
+input[type="range"]:focus-visible {
+  box-shadow: var(--n-focus-ring);
+}

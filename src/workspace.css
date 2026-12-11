@@ -1,0 +1,196 @@
+/* Workspace — panels on hairlines, tabs as segments */
+
+.workspace-ribbon.mod-left {
+  border-inline-end: 1px solid var(--n-separator);
+}
+
+.workspace-ribbon.mod-left::before {
+  border-bottom-color: transparent;
+}
+
+.side-dock-ribbon-action {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+}
+
+/* Main tab strip */
+.mod-root .workspace-tab-header-container {
+  background-color: var(--n-bg);
+  align-items: center;
+}
+
+/* Tabs: the app's curved tab shape is replaced by a segment drawn on the inner element */
+.workspace-tab-header-container .workspace-tab-header {
+  padding: 1px 2px;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.mod-sidedock .workspace-tab-header-container .workspace-tab-header {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+}
+
+.workspace-tab-header-container .workspace-tab-header.is-active {
+  padding: 1px 2px;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.workspace-tab-header-container .workspace-tab-header:not(.is-active):hover {
+  padding: 1px 2px;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+/* Side panel tabs keep one size in every state, so hovering never shifts their neighbours */
+.mod-sidedock .workspace-tab-header-container .workspace-tab-header.is-active {
+  padding: 0;
+}
+
+.mod-sidedock .workspace-tab-header-container .workspace-tab-header:not(.is-active):hover {
+  padding: 0;
+}
+
+.workspace-tab-header-container .workspace-tab-header::before,
+.workspace-tab-header-container .workspace-tab-header::after {
+  display: none;
+}
+
+.workspace-tab-header-inner {
+  transition: background-color 150ms var(--n-ease);
+}
+
+.workspace-tab-header-inner::after {
+  display: none;
+}
+
+.mod-root .workspace-tab-header-inner {
+  height: 30px;
+  padding-inline: 14px 6px;
+}
+
+/* Side panel tab icons: ghost icon buttons, the current one filled */
+.mod-sidedock .workspace-tab-header-inner {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  justify-content: center;
+}
+
+.workspace-tab-header.is-before-active .workspace-tab-header-inner {
+  border-bottom-right-radius: var(--n-r-3xl);
+}
+
+.mod-root .workspace-tab-header.is-active .workspace-tab-header-inner {
+  background-color: var(--n-segment);
+  box-shadow: var(--n-ring);
+}
+
+.mod-sidedock .workspace-tab-header.is-active .workspace-tab-header-inner {
+  background-color: var(--n-default);
+}
+
+.mod-sidedock .workspace-tab-header:not(.is-active):hover .workspace-tab-header-inner {
+  background-color: var(--n-default);
+}
+
+.mod-root .workspace-tab-header-container-inner {
+  align-items: center;
+}
+
+.mod-sidedock .workspace-tab-header-container-inner {
+  align-items: center;
+  gap: 4px;
+}
+
+.mod-root .workspace-tab-header-inner-title {
+  font-weight: 500;
+}
+
+.workspace-tab-header-inner-close-button {
+  border-radius: 50%;
+}
+
+.workspace-tab-header-new-tab,
+.workspace-tab-header-tab-list {
+  padding-block: 0;
+}
+
+.mod-sidedock .workspace-tab-header.is-active .workspace-tab-header-inner-icon {
+  color: var(--n-fg);
+}
+
+.view-header {
+  border-bottom: 0;
+}
+
+.view-header-title {
+  font-weight: 500;
+}
+
+.status-bar {
+  border-color: var(--n-separator);
+}
+
+/* Sidebar tree: 13px rows, soft accent for the current item */
+.nav-files-container, .workspace-leaf-content[data-type="tag"] .tag-container {
+  padding-inline: 10px;
+}
+
+.tree-item-self {
+  transition: background-color 100ms ease-out, color 100ms ease-out;
+}
+
+.tree-item-self:focus-visible {
+  box-shadow: inset var(--n-focus-ring);
+}
+
+.tree-item-self.is-active {
+  font-weight: 500;
+}
+
+.nav-file-tag {
+  border-radius: 999px;
+  background-color: var(--n-default);
+  color: var(--n-muted);
+  font-size: 10px;
+  font-weight: 500;
+  padding: 1px 6px;
+}
+
+.tree-item-flair {
+  border-radius: 999px;
+  background-color: var(--n-default);
+  color: var(--n-muted);
+  font-size: 11px;
+  padding: 0 6px;
+  line-height: 18px;
+}
+
+.workspace-sidedock-vault-profile {
+  border-top: 1px solid var(--n-separator);
+}
+
+/* File tree row with its context menu open */
+.workspace .tree-item-self.has-active-menu,
+.workspace .tree-item-self.has-active-menu:hover {
+  background-color: var(--n-default);
+  box-shadow: none;
+  outline: 0;
+}
+
+/* Search results: surface cards */
+.search-result-file-matches {
+  border-radius: var(--n-r-xl);
+  box-shadow: var(--n-ring);
+  background-color: var(--n-surface);
+  overflow: hidden;
+}
+
+.search-result-file-match:not(:first-child) {
+  border-top: 1px solid var(--n-separator);
+}

@@ -1,0 +1,327 @@
+/* Obsidian variables */
+
+/* .mod-macos redefines several of these, so match its specificity and win */
+body.theme-light,
+body.theme-dark {
+  --font-interface-theme: "DM Sans", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-text-theme: "DM Sans", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-monospace-theme: "JetBrains Mono", "SF Mono", ui-monospace, monospace;
+  --line-height-normal: 1.75;
+  --line-height-tight: 1.5;
+  --font-weight: 400;
+  --bold-weight: 600;
+  --file-line-width: 720px;
+  --corner-shape: round;
+  --radius-s: var(--n-r-sm);
+  --radius-m: var(--n-r-lg);
+  --radius-l: var(--n-r-xl);
+  --radius-xl: var(--n-r-3xl);
+
+  /* Field: 32px tall, 12px radius, hairline border, no shadow */
+  --input-height: 32px;
+  --input-radius: var(--n-r-xl);
+  --input-padding: 4px 12px;
+  --input-font-weight: 400;
+  --input-border-width: 1px;
+  --input-border-width-focus: 2px;
+  --input-shadow: inset 0 0 0 1px var(--n-field-border);
+  --input-shadow-hover: inset 0 0 0 1px var(--n-muted);
+  --search-input-radius: var(--n-r-xl);
+  --search-input-corner-shape: round;
+  --dropdown-background: var(--n-field);
+  --dropdown-background-hover: var(--n-field);
+  --dropdown-icon-background: transparent;
+  --dropdown-text-align: start;
+  --dropdown-padding-start: 12px;
+  --dropdown-padding-end: 30px;
+  --dropdown-icon-inset: 10px;
+
+  /* Button: pill */
+  --button-radius: var(--n-r-3xl);
+  --clickable-icon-radius: var(--n-r-3xl);
+
+  /* Switch: 40x20 track, 22x16 thumb */
+  --toggle-width: 40px; --toggle-s-width: 40px;
+  --toggle-border-width: 2px; --toggle-s-border-width: 2px;
+  --toggle-thumb-width: 22px; --toggle-s-thumb-width: 22px;
+  --toggle-thumb-height: 16px; --toggle-s-thumb-height: 16px;
+  --toggle-radius: var(--n-r-xl);
+  --toggle-thumb-radius: var(--n-r-lg);
+  --toggle-thumb-color: #fff;
+  --toggle-thumb-opacity-active: 1;
+
+  /* Checkbox */
+  --checkbox-radius: var(--n-r-md);
+  --checkbox-marker-color: var(--n-accent-fg);
+  --checkbox-color: var(--n-accent);
+  --checkbox-color-hover: var(--n-accent-hover);
+  --checkbox-border-color: var(--n-field-border);
+  --checkbox-border-color-hover: var(--n-muted);
+
+  /* Slider: thick track, accent-ringed thumb */
+  --slider-track-height: 20px;
+  --slider-track-background: var(--n-default);
+  --slider-fill-background: var(--n-accent);
+  --slider-thumb-height: 20px;
+  --slider-thumb-width: 28px;
+  --slider-thumb-height-active: 20px;
+  --slider-thumb-width-active: 28px;
+  --slider-thumb-y: 0px;
+  --slider-thumb-y-active: 0px;
+  --slider-thumb-radius: var(--n-r-xl);
+  --slider-thumb-border-width: 3px;
+  --slider-thumb-border-color: var(--n-accent);
+  --slider-thumb-background: #fff;
+  --slider-thumb-background-hover: #fff;
+  --slider-thumb-shadow: none;
+  --slider-thumb-opacity-active: 1;
+
+  /* Overlays: one hairline ring, never a drop shadow or blur */
+  --shadow-xs: var(--n-ring);
+  --shadow-s: var(--n-ring);
+  --shadow-l: var(--n-ring);
+  --raised-shadow: var(--n-ring);
+  --raised-blur: none;
+  --blur-s: none; --blur-m: none; --blur-l: none;
+  --menu-backdrop-filter: none;
+  --menu-radius: var(--n-r-2h);
+  --menu-padding: 4px;
+  --menu-border-width: 0px;
+  --menu-shadow: var(--n-ring);
+  --modal-radius: var(--n-r-3xl);
+  --modal-border-width: 0px;
+  --prompt-border-width: 0px;
+  --tooltip-radius: var(--n-r-xl);
+  --tooltip-padding: 8px;
+  --tooltip-font-size: 12px;
+  --tooltip-shadow: var(--n-ring);
+  --notice-radius: var(--n-r-3xl);
+  --notice-padding: 12px 16px;
+  --notice-shadow: var(--n-ring);
+  --hotkey-radius: var(--n-r-lg);
+  --hotkey-corner-shape: round;
+  --pill-radius: var(--n-r-2xl);
+  --swatch-radius: 999px;
+
+  /* Sidebar item */
+  --nav-item-radius: var(--n-r-lg);
+  --nav-item-size: 13px;
+  --nav-item-weight-active: 500;
+  --vault-profile-radius: var(--n-r-xl);
+
+  /* Tabs */
+  --header-height: 44px;
+  --tab-curve: 0px;
+  --tab-radius: var(--n-r-3xl);
+  --tab-radius-active: var(--n-r-3xl);
+  --tab-outline-width: 1px;
+  --tab-divider-color: transparent;
+  --tab-font-size: 13px;
+
+  /* Settings */
+  --setting-items-radius: var(--n-r-3xl);
+  --setting-items-border-width: 1px;
+  --setting-items-padding-x: 20px;
+  --setting-items-padding-y: 16px;
+  --setting-group-heading-size: 14px;
+  --setting-group-heading-weight: 600;
+
+  /* Content */
+  --h1-weight: 600; --h2-weight: 600; --h3-weight: 600;
+  --h4-weight: 600; --h5-weight: 600; --h6-weight: 600;
+  --h1-size: 1.75em; --h2-size: 1.45em; --h3-size: 1.25em;
+  --h4-size: 1.1em; --h5-size: 1em; --h6-size: 0.9em;
+  --h1-line-height: 1.3; --h2-line-height: 1.35; --h3-line-height: 1.4;
+  --inline-title-weight: 600;
+  --callout-radius: var(--n-r-3xl);
+  --callout-border-width: 0px;
+  --callout-padding: 12px 16px;
+  --callout-title-weight: 500;
+  --callout-content-padding: 0;
+  --code-radius: var(--n-r-2xl);
+  --image-radius: var(--n-r-xl);
+  --mermaid-radius: var(--n-r-2xl);
+  --embed-padding: 0 0 0 16px;
+  --tag-radius: var(--n-r-2xl);
+  --tag-border-width: 0px;
+  --tag-padding-x: 8px;
+  --tag-padding-y: 2px;
+  --tag-size: 0.8em;
+  --tag-weight: 500;
+  --table-border-width: 0px;
+  --table-header-border-width: 0px;
+  --table-selection-border-radius: var(--n-r-md);
+  --blockquote-border-thickness: 2px;
+  --list-bullet-radius: 50%;
+  --metadata-property-radius: var(--n-r-lg);
+  --metadata-property-radius-hover: var(--n-r-lg);
+  --metadata-property-radius-focus: var(--n-r-lg);
+  --bases-cards-radius: var(--n-r-2xl);
+  --bases-table-container-border-radius: var(--n-r-xl);
+  --bases-embed-border-radius: var(--n-r-xl);
+  --canvas-controls-radius: var(--n-r-xl);
+  --scrollbar-radius: 999px;
+  --status-bar-radius: var(--n-r-xl) 0 0 0;
+}
+
+body.theme-light,
+body.theme-dark {
+  /* App: paper page, surface-secondary side panels, lighter cards */
+  --background-primary: var(--n-bg);
+  --background-primary-alt: var(--n-surface-3);
+  --background-secondary: var(--n-surface-2);
+  --background-secondary-alt: var(--n-surface-2);
+  --background-modifier-border: var(--n-border);
+  --background-modifier-border-hover: var(--n-field-border);
+  --background-modifier-border-focus: var(--n-focus);
+  --background-modifier-hover: var(--n-default);
+  --background-modifier-active-hover: var(--n-accent-soft);
+  --background-modifier-form-field: var(--n-field);
+  --background-modifier-form-field-hover: var(--n-field);
+  --background-modifier-cover: var(--n-backdrop);
+  --background-modifier-error: var(--n-danger);
+  --background-modifier-error-hover: var(--n-danger-hover);
+  --background-modifier-success: var(--color-green);
+  --background-modifier-message: var(--n-overlay);
+  --text-normal: var(--n-fg);
+  --text-muted: var(--n-muted);
+  --text-faint: var(--n-faint);
+  --text-accent: var(--n-accent-soft-fg);
+  --text-accent-hover: var(--n-accent);
+  --text-on-accent: var(--n-accent-fg);
+  --text-on-accent-inverted: var(--n-accent-fg);
+  --text-selection: color-mix(in oklab, var(--n-accent) 22%, transparent);
+  --text-highlight-bg: var(--n-highlight);
+  --text-error: var(--n-danger);
+  --text-success: var(--color-green);
+  --text-warning: var(--color-orange);
+  --interactive-normal: var(--n-secondary);
+  --interactive-hover: var(--n-secondary-hover);
+  --interactive-accent: var(--n-accent);
+  --interactive-accent-hover: var(--n-accent-hover);
+  --color-accent: var(--n-accent);
+  --color-accent-1: var(--n-accent-hover);
+  --color-accent-2: var(--n-accent-hover);
+  --divider-color: var(--n-separator);
+  --divider-color-hover: var(--n-accent);
+  --titlebar-background: var(--n-surface-2);
+  --titlebar-background-focused: var(--n-surface-2);
+  --ribbon-background: var(--n-surface-2);
+  --ribbon-background-collapsed: var(--n-surface-2);
+  --tab-container-background: var(--n-surface-2);
+  --tab-background-active: transparent;
+  --tab-outline-color: var(--n-separator);
+  --tab-text-color: var(--n-muted);
+  --tab-text-color-active: var(--n-fg);
+  --tab-text-color-focused: var(--n-muted);
+  --tab-text-color-focused-active: var(--n-fg);
+  --tab-text-color-focused-active-current: var(--n-fg);
+  --tab-inner-background-hover: var(--n-default);
+  --status-bar-background: var(--n-surface-2);
+  --status-bar-border-color: var(--n-separator);
+  --file-header-background: var(--n-bg);
+  --file-header-background-focused: var(--n-bg);
+  --modal-background: var(--n-overlay);
+  --modal-sidebar-background: var(--n-surface-2);
+  --settings-background: var(--n-bg);
+  --prompt-background: var(--n-overlay);
+  --menu-background: var(--n-overlay);
+  --suggestion-background: var(--n-overlay);
+  --tooltip-background: var(--n-overlay);
+  --tooltip-color: var(--n-fg);
+  --notice-background: var(--n-surface);
+  --notice-color: var(--n-fg);
+  --hotkey-background: var(--n-default);
+  --setting-items-background: var(--n-surface);
+  --setting-items-divider-color: var(--n-separator);
+  --setting-items-border-color: var(--n-border);
+  --setting-group-heading-color: var(--n-fg);
+  --icon-color: var(--n-muted);
+  --icon-color-hover: var(--n-fg);
+  --icon-color-active: var(--n-accent-soft-fg);
+  --icon-color-focused: var(--n-fg);
+  --icon-opacity: 1;
+  --nav-item-color: var(--n-muted);
+  --nav-item-color-hover: var(--n-fg);
+  --nav-item-color-active: var(--n-accent-soft-fg);
+  --nav-item-color-selected: var(--n-fg);
+  --nav-item-background-hover: var(--n-default);
+  --nav-item-background-active: var(--n-accent-soft);
+  --nav-item-background-selected: var(--n-accent-soft);
+  --nav-indentation-guide-color: var(--n-separator);
+  --nav-collapse-icon-color: var(--n-faint);
+  --nav-collapse-icon-color-collapsed: var(--n-faint);
+  --link-color: var(--n-link);
+  --link-color-hover: var(--n-accent-soft-fg);
+  --link-unresolved-color: var(--n-faint);
+  --link-unresolved-opacity: 1;
+  --link-unresolved-decoration-color: var(--n-border);
+  --link-external-color: var(--n-link);
+  --link-external-color-hover: var(--n-accent-soft-fg);
+  --link-decoration: underline;
+  --link-decoration-thickness: 1px;
+  --h1-color: var(--n-fg); --h2-color: var(--n-fg); --h3-color: var(--n-fg);
+  --h4-color: var(--n-fg); --h5-color: var(--n-fg); --h6-color: var(--n-muted);
+  --inline-title-color: var(--n-fg);
+  --bold-color: var(--n-fg);
+  --italic-color: var(--n-fg);
+  --hr-color: var(--n-separator);
+  --list-marker-color: var(--n-faint);
+  --list-marker-color-collapsed: var(--n-accent);
+  --collapse-icon-color: var(--n-faint);
+  --collapse-icon-color-collapsed: var(--n-accent-soft-fg);
+  --blockquote-border-color: var(--n-border);
+  --blockquote-color: var(--n-muted);
+  --embed-border-start: 2px solid var(--n-border);
+  --code-background: var(--n-surface);
+  --code-normal: var(--n-fg);
+  --code-comment: var(--n-faint);
+  --code-keyword: var(--color-purple);
+  --code-string: var(--color-green);
+  --code-function: var(--color-blue);
+  --code-value: var(--color-orange);
+  --code-property: var(--color-cyan);
+  --code-tag: var(--color-red);
+  --code-operator: var(--n-muted);
+  --code-punctuation: var(--n-muted);
+  --code-important: var(--color-orange);
+  --tag-background: var(--n-accent-soft);
+  --tag-background-hover: var(--n-accent-soft-hover);
+  --tag-color: var(--n-accent-soft-fg);
+  --tag-color-hover: var(--n-accent-soft-fg);
+  --pill-background: var(--n-default);
+  --pill-background-hover: var(--n-default-hover);
+  --pill-border-width: 0px;
+  --pill-color: var(--n-fg);
+  --pill-color-hover: var(--n-fg);
+  --checklist-done-color: var(--n-faint);
+  --checklist-done-decoration: line-through;
+  --table-border-color: var(--n-separator);
+  --table-header-background: var(--n-default);
+  --table-header-background-hover: var(--n-default);
+  --table-header-color: var(--n-muted);
+  --table-header-weight: 500;
+  --table-row-background-hover: transparent;
+  --table-selection: var(--n-accent-soft);
+  --scrollbar-bg: transparent;
+  --scrollbar-thumb-bg: color-mix(in oklab, var(--n-fg) 14%, transparent);
+  --scrollbar-active-thumb-bg: color-mix(in oklab, var(--n-fg) 26%, transparent);
+  --graph-node: var(--n-muted);
+  --graph-node-focused: var(--n-accent);
+  --graph-node-unresolved: var(--n-faint);
+  --graph-node-tag: var(--color-orange);
+  --graph-node-attachment: var(--color-green);
+  --graph-line: var(--n-border);
+  --canvas-background: var(--n-bg);
+  --canvas-dot-pattern: var(--n-border);
+  --metadata-label-text-color: var(--n-muted);
+  --metadata-input-background-active: var(--n-default);
+  --search-result-background: var(--n-surface);
+  --swatch-shadow: inset 0 0 0 1px var(--n-border);
+  --bases-cards-shadow: var(--n-ring);
+  --bases-kanban-card-shadow: var(--n-ring);
+  --pdf-shadow: var(--n-ring);
+  --pdf-thumbnail-shadow: var(--n-ring);
+  --embed-actions-shadow: var(--n-ring);
+  --embed-actions-background: var(--n-overlay);
+}

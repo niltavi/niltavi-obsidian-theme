@@ -1,0 +1,119 @@
+/* Menu, popover, suggestions — overlay with a ring; 16px items */
+
+.menu {
+  padding: 0;
+}
+
+.menu .menu-scroll {
+  padding: 4px;
+}
+
+.menu-item {
+  min-height: 32px;
+  padding: 4px 8px;
+  gap: 10px;
+  border-radius: var(--n-r-2xl);
+  transition: background-color 100ms ease-out;
+}
+
+.menu-item:focus-visible {
+  box-shadow: inset var(--n-focus-ring);
+}
+
+.menu-item:hover:not(.is-disabled, .is-label),
+.menu-item.selected:not(.is-disabled, .is-label) {
+  background-color: var(--n-default);
+}
+
+.menu-item-icon {
+  color: var(--n-muted);
+}
+
+.menu-item.is-warning,
+.menu-item.is-warning .menu-item-icon {
+  color: var(--n-danger);
+}
+
+.menu-item.is-label {
+  color: var(--n-muted);
+  font-size: 11px;
+  font-weight: 500;
+  min-height: 24px;
+}
+
+.menu-separator {
+  margin: 4px -4px;
+  border-bottom-color: var(--n-separator);
+}
+
+.suggestion-container {
+  border: 0;
+  border-radius: var(--n-r-2h);
+  box-shadow: var(--n-ring);
+}
+
+.suggestion {
+  padding: 4px;
+}
+
+.suggestion-item {
+  min-height: 32px;
+  padding: 6px 10px;
+  border-radius: var(--n-r-2xl);
+  font-size: 14px;
+}
+
+.suggestion-item.is-selected {
+  background-color: var(--n-default);
+}
+
+.suggestion-item.mod-complex .suggestion-hotkey,
+.setting-hotkey,
+kbd {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 0 8px;
+  border-radius: var(--n-r-lg);
+  background-color: var(--n-default);
+  color: var(--n-muted);
+  font-family: var(--font-interface);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.setting-hotkey {
+  padding-inline: 8px 4px;
+  min-height: 24px;
+}
+
+.setting-hotkey.mod-empty {
+  padding-inline-end: 8px;
+}
+
+.setting-hotkey.mod-active {
+  background-color: var(--n-accent);
+  color: var(--n-accent-fg);
+}
+
+.popover,
+.popover.hover-popover {
+  border: 0;
+  border-radius: var(--n-r-3xl);
+  background-color: var(--n-overlay);
+  box-shadow: var(--n-ring);
+}
+
+.tooltip {
+  font-weight: 400;
+}
+
+.tooltip .tooltip-arrow {
+  display: none;
+}
+
+.notice {
+  box-shadow: var(--n-ring);
+  border: 0;
+  font-size: 13px;
+}

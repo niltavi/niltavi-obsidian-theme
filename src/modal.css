@@ -1,0 +1,96 @@
+/* Modal, command palette */
+
+.modal {
+  padding: 24px;
+  box-shadow: var(--n-ring);
+}
+
+.modal-title {
+  margin-inline: 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.modal-content {
+  color: var(--n-fg);
+}
+
+.modal-button-container {
+  margin-top: 24px;
+  gap: 8px;
+}
+
+.modal-close-button,
+.modal > .modal-header-button {
+  top: 14px;
+  inset-inline-end: 14px;
+  width: 24px;
+  height: 24px;
+  padding: 4px;
+  border-radius: var(--n-r-xl);
+  background-color: var(--n-default);
+  color: var(--n-muted);
+}
+
+.modal-close-button:hover,
+.modal > .modal-header-button:hover {
+  background-color: var(--n-default-hover);
+  color: var(--n-fg);
+}
+
+body .modal:not(.mod-settings) .setting-item:where(:not(.setting-group *)) {
+  border-width: 1px 0 0;
+  border-color: var(--n-separator);
+  border-radius: 0;
+}
+
+body .modal:not(.mod-settings) .setting-item:where(:not(.setting-group *)):first-of-type {
+  border-top-width: 0;
+}
+
+.modal-bg {
+  backdrop-filter: none;
+}
+
+.prompt {
+  border-radius: var(--n-r-3xl);
+  box-shadow: var(--n-ring);
+}
+
+.prompt-input-container {
+  border-bottom: 1px solid var(--n-separator);
+}
+
+.prompt-input-container input.prompt-input,
+.prompt-input-container input.prompt-input:hover,
+.prompt-input-container input.prompt-input:focus {
+  height: 48px;
+  padding-inline: 20px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: 15px;
+}
+
+.prompt-results {
+  padding: 8px;
+}
+
+.prompt .suggestion-item {
+  min-height: 36px;
+  padding: 6px 12px;
+}
+
+.prompt-instructions {
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--n-separator);
+  font-size: 12px;
+}
+
+.prompt-instruction-command {
+  font-weight: 500;
+  color: var(--n-fg);
+}

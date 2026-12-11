@@ -1,0 +1,130 @@
+/* Tokens */
+
+body {
+  /* Palette primitives */
+  --n-paper: #F5F1E6;
+  --n-ink: #283E38;
+  --n-niltava-300: #9EC3FF; --n-niltava-400: #79A4FF; --n-niltava-500: #5882FF;
+  --n-niltava-600: #3A5CF4; --n-niltava-700: #3345CF; --n-niltava-975: #0B0938;
+  --n-throat-400: #A1A6B3; --n-throat-500: #868C9B; --n-throat-800: #404759;
+  --n-throat-950: #1B2235; --n-throat-975: #0B1224;
+  --n-slate-300: #B2C3D9; --n-slate-400: #92A8C5; --n-slate-500: #768EAE;
+  --n-slate-700: #485D78; --n-slate-800: #37485F;
+  --n-stone-500: #928B7D; --n-stone-950: #25221D;
+
+  /* Radius scale: --radius is 8px, the rest are multiples */
+  --n-r-sm: 4px;    /* 0.5  */
+  --n-r-md: 6px;    /* 0.75 checkbox */
+  --n-r-lg: 8px;    /* 1    sidebar item, kbd */
+  --n-r-xl: 12px;   /* 1.5  field, tooltip, switch */
+  --n-r-2xl: 16px;  /* 2    menu item, chip */
+  --n-r-2h: 20px;   /* 2.5  tabs list, floating bar, menu */
+  --n-r-3xl: 24px;  /* 3    button, card, modal, popover */
+  --n-ease: cubic-bezier(0.2, 0, 0, 1);
+  --n-ring: 0 0 0 1px var(--n-border);
+  --n-focus-ring: 0 0 0 2px var(--n-focus);
+}
+
+.theme-light {
+  color-scheme: light;
+
+  --n-bg: var(--n-paper);
+  --n-fg: var(--n-ink);
+  --n-surface: color-mix(in oklab, var(--n-paper) 85%, #fff 15%);
+  --n-surface-2: var(--n-paper);
+  --n-surface-3: color-mix(in oklab, var(--n-paper) 92%, var(--n-ink) 8%);
+  --n-overlay: color-mix(in oklab, var(--n-paper) 85%, #fff 15%);
+  --n-muted: color-mix(in oklab, var(--n-ink) 75%, var(--n-paper) 25%);
+  --n-faint: var(--n-throat-500);
+  --n-default: color-mix(in oklab, var(--n-paper) 93%, var(--n-ink) 7%);
+  --n-field: color-mix(in oklab, var(--n-paper) 85%, #fff 15%);
+  --n-field-border: color-mix(in oklab, var(--n-paper) 78%, var(--n-ink) 22%);
+  --n-segment: color-mix(in oklab, var(--n-paper) 85%, #fff 15%);
+  --n-border: color-mix(in oklab, var(--n-paper) 86%, var(--n-ink) 14%);
+  --n-separator: color-mix(in oklab, var(--n-paper) 92%, var(--n-ink) 8%);
+  --n-accent: var(--n-niltava-600);
+  --n-accent-fg: #fff;
+  --n-accent-soft: color-mix(in oklab, var(--n-accent) 15%, transparent);
+  --n-accent-soft-hover: color-mix(in oklab, var(--n-accent) 20%, transparent);
+  --n-accent-soft-fg: var(--n-niltava-700);
+  --n-focus: var(--n-niltava-500);
+  --n-link: var(--n-slate-700);
+  --n-secondary: color-mix(in oklab, var(--n-paper) 92%, var(--n-slate-500) 8%);
+  --n-secondary-hover: color-mix(in oklab, var(--n-paper) 86%, var(--n-slate-500) 14%);
+  --n-secondary-fg: var(--n-slate-700);
+  --n-tertiary: color-mix(in oklab, var(--n-paper) 95%, var(--n-stone-500) 5%);
+  --n-tertiary-hover: color-mix(in oklab, var(--n-paper) 88%, var(--n-stone-500) 12%);
+  --n-tertiary-fg: var(--n-slate-700);
+  --n-danger: #D30033;
+  --n-danger-fg: #fff;
+  --n-backdrop: color-mix(in oklab, var(--n-throat-975) 45%, transparent);
+  --n-highlight: color-mix(in oklab, #E6BD41 35%, transparent);
+  --n-thumb-shadow: 0 0 1px rgb(0 0 0 / 30%), 0 2px 10px rgb(0 0 0 / 6%);
+  --accent-h: 229; --accent-s: 89%; --accent-l: 59%;
+
+  /* Obsidian named colors: the 600 steps */
+  --color-red-rgb: 211, 0, 51;      --color-red: #D30033;
+  --color-orange-rgb: 191, 65, 0;   --color-orange: #BF4100;
+  --color-yellow-rgb: 154, 100, 0;  --color-yellow: #9A6400;
+  --color-green-rgb: 0, 135, 79;    --color-green: #00874F;
+  --color-cyan-rgb: 0, 120, 182;    --color-cyan: #0078B6;
+  --color-blue-rgb: 58, 92, 244;    --color-blue: #3A5CF4;
+  --color-purple-rgb: 131, 61, 233; --color-purple: #833DE9;
+  --color-pink-rgb: 249, 50, 78;    --color-pink: #F9324E;
+}
+
+.theme-dark {
+  color-scheme: dark;
+
+  --n-bg: var(--n-throat-975);
+  --n-fg: var(--n-paper);
+  --n-surface: color-mix(in oklab, var(--n-throat-975) 70%, var(--n-throat-950) 30%);
+  --n-surface-2: color-mix(in oklab, var(--n-throat-975) 55%, var(--n-throat-950) 45%);
+  --n-surface-3: color-mix(in oklab, var(--n-throat-975) 35%, var(--n-throat-950) 65%);
+  --n-overlay: color-mix(in oklab, var(--n-throat-975) 50%, var(--n-throat-950) 50%);
+  --n-muted: var(--n-throat-400);
+  --n-faint: var(--n-throat-500);
+  --n-default: color-mix(in oklab, var(--n-throat-975) 35%, var(--n-throat-950) 65%);
+  --n-field: color-mix(in oklab, var(--n-throat-975) 70%, var(--n-throat-950) 30%);
+  --n-field-border: color-mix(in oklab, var(--n-throat-975) 40%, var(--n-throat-800) 60%);
+  --n-segment: color-mix(in oklab, var(--n-throat-975) 55%, var(--n-throat-950) 45%);
+  --n-border: color-mix(in oklab, var(--n-throat-975) 60%, var(--n-throat-800) 40%);
+  --n-separator: color-mix(in oklab, var(--n-throat-975) 35%, var(--n-throat-950) 65%);
+  --n-accent: var(--n-niltava-400);
+  --n-accent-fg: var(--n-niltava-975);
+  --n-accent-soft: color-mix(in oklab, var(--n-accent) 15%, transparent);
+  --n-accent-soft-hover: color-mix(in oklab, var(--n-accent) 20%, transparent);
+  --n-accent-soft-fg: var(--n-niltava-300);
+  --n-focus: var(--n-niltava-400);
+  --n-link: var(--n-slate-300);
+  --n-secondary: color-mix(in oklab, var(--n-throat-975) 80%, var(--n-slate-800) 20%);
+  --n-secondary-hover: color-mix(in oklab, var(--n-throat-975) 70%, var(--n-slate-800) 30%);
+  --n-secondary-fg: var(--n-slate-300);
+  --n-tertiary: color-mix(in oklab, var(--n-throat-975) 70%, var(--n-stone-950) 30%);
+  --n-tertiary-hover: color-mix(in oklab, var(--n-throat-975) 45%, var(--n-stone-950) 55%);
+  --n-tertiary-fg: var(--n-slate-400);
+  --n-danger: #FF747B;
+  --n-danger-fg: #2C0003;
+  --n-backdrop: color-mix(in oklab, var(--n-throat-975) 60%, transparent);
+  --n-highlight: color-mix(in oklab, #E6BD41 28%, transparent);
+  --n-thumb-shadow: 0 0 1px rgb(0 0 0 / 40%);
+  --accent-h: 221; --accent-s: 100%; --accent-l: 74%;
+
+  /* Obsidian named colors: the 400 steps */
+  --color-red-rgb: 255, 116, 123;    --color-red: #FF747B;
+  --color-orange-rgb: 246, 132, 0;   --color-orange: #F68400;
+  --color-yellow-rgb: 230, 189, 65;  --color-yellow: #E6BD41;
+  --color-green-rgb: 60, 195, 112;   --color-green: #3CC370;
+  --color-cyan-rgb: 40, 180, 240;    --color-cyan: #28B4F0;
+  --color-blue-rgb: 121, 164, 255;   --color-blue: #79A4FF;
+  --color-purple-rgb: 173, 144, 255; --color-purple: #AD90FF;
+  --color-pink-rgb: 255, 165, 167;   --color-pink: #FFA5A7;
+}
+
+.theme-light,
+.theme-dark {
+  --n-default-hover: color-mix(in oklab, var(--n-default) 96%, var(--n-fg) 4%);
+  --n-accent-hover: color-mix(in oklab, var(--n-accent) 90%, var(--n-accent-fg) 10%);
+  --n-danger-hover: color-mix(in oklab, var(--n-danger) 90%, var(--n-danger-fg) 10%);
+  --n-danger-soft: color-mix(in oklab, var(--n-danger) 15%, transparent);
+}

@@ -1,0 +1,18 @@
+{
+	"name": "niltavi-obsidian-theme",
+	"version": "1.0.0",
+	"private": true,
+	"description": "A calm paper-and-ink theme for Obsidian.",
+	"license": "AGPL-3.0-only",
+	"type": "module",
+	"scripts": {
+		"build": "node scripts/build.mjs",
+		"lint": "stylelint \"src/**/*.css\"",
+		"install-theme": "npm run build && node scripts/install.mjs",
+		"version": "node version-bump.mjs && npm run build && git add manifest.json versions.json theme.css"
+	},
+	"devDependencies": {
+		"stylelint": "^17.0.0",
+		"stylelint-config-obsidianmd": "^0.1.0"
+	}
+}

@@ -1,0 +1,48 @@
+/* Canvas: cards, control groups and the floating card menu */
+.canvas-node-container {
+  border-radius: var(--n-r-2xl);
+  box-shadow: none;
+  background-color: var(--n-surface);
+}
+
+.canvas-node:not(.is-themed) .canvas-node-container {
+  border-color: var(--n-border);
+}
+
+.canvas-node.is-focused .canvas-node-container,
+.canvas-node.is-selected .canvas-node-container {
+  box-shadow: var(--n-focus-ring);
+}
+
+.canvas-control-group {
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--n-r-xl);
+  box-shadow: var(--n-ring);
+  background-color: var(--n-overlay);
+}
+
+.canvas-control-item {
+  background-color: var(--n-overlay);
+  border-bottom-color: var(--n-separator);
+}
+
+.canvas-control-item:hover {
+  background-color: var(--n-default);
+}
+
+.canvas-card-menu {
+  gap: 4px;
+  padding: 4px;
+  border-radius: 20px;
+  box-shadow: var(--n-ring);
+  background-color: var(--n-overlay);
+}
+
+.canvas-card-menu-button {
+  border-radius: var(--n-r-2xl);
+}
+
+.canvas-card-menu-button:hover {
+  background-color: var(--n-default);
+}

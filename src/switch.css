@@ -1,0 +1,39 @@
+/* Switch — sized by the --toggle-* variables above */
+
+.checkbox-container {
+  background-color: var(--n-default);
+  box-shadow: inset 0 0 0 1px var(--n-border);
+  transition: background-color 250ms var(--n-ease), box-shadow 150ms ease-out;
+}
+
+.checkbox-container:hover {
+  background-color: var(--n-default-hover);
+}
+
+.checkbox-container.is-enabled {
+  background-color: var(--n-accent);
+  box-shadow: none;
+}
+
+.checkbox-container.is-enabled:hover {
+  background-color: var(--n-accent-hover);
+}
+
+.checkbox-container::after {
+  box-shadow: var(--n-thumb-shadow);
+  outline: 0;
+  transition: transform 300ms var(--n-ease), background-color 200ms ease-out;
+}
+
+.checkbox-container.is-enabled::after {
+  background-color: var(--n-accent-fg);
+}
+
+/* Same selectors as the app's focus outlines, so the ring below replaces them. */
+.checkbox-container:focus-visible,
+.checkbox-container.mod-small:focus-visible,
+.modal .checkbox-container:focus-visible,
+body:not(.is-mobile) .setting-group.mod-list .checkbox-container:focus-visible {
+  outline: 0;
+  box-shadow: var(--n-focus-ring);
+}

@@ -1,0 +1,193 @@
+/* Note content */
+
+/* Links: quiet underline */
+.markdown-rendered a,
+.cm-s-obsidian span.cm-hmd-internal-link .cm-underline,
+.cm-s-obsidian span.cm-link .cm-underline,
+.cm-s-obsidian span.cm-url .cm-underline {
+  text-decoration-color: color-mix(in oklab, var(--n-link) 35%, transparent);
+  text-underline-offset: 3px;
+  transition: color 150ms var(--n-ease), text-decoration-color 150ms var(--n-ease);
+}
+
+a:focus-visible {
+  box-shadow: inset var(--n-focus-ring);
+}
+
+.markdown-rendered a:hover {
+  text-decoration-color: currentcolor;
+}
+
+/* Chip */
+.markdown-rendered a.tag,
+.cm-s-obsidian span.cm-hashtag {
+  font-family: var(--font-interface);
+  line-height: 20px;
+}
+
+/* Inline code: soft tile */
+.markdown-rendered :not(pre) > code,
+.cm-s-obsidian span.cm-inline-code {
+  padding: 0.1em 0.4em;
+  border-radius: var(--n-r-md);
+  background-color: var(--n-default);
+  font-size: 0.86em;
+}
+
+.cm-s-obsidian span.cm-inline-code.cm-formatting {
+  padding-inline: 0;
+}
+
+/* Code block: a card */
+.markdown-rendered pre {
+  padding: 14px 16px;
+  box-shadow: var(--n-ring);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.markdown-source-view.mod-cm6 .cm-line[class~="HyperMD-codeblock"] {
+  line-height: 1.7;
+}
+
+.markdown-source-view.mod-cm6 [class~="HyperMD-codeblock-begin"] {
+  border-radius: var(--n-r-2xl) var(--n-r-2xl) 0 0;
+}
+
+.markdown-source-view.mod-cm6 [class~="HyperMD-codeblock-end"] {
+  border-radius: 0 0 var(--n-r-2xl) var(--n-r-2xl);
+}
+
+.markdown-rendered pre > button.copy-code-button,
+.markdown-source-view .code-block-flair {
+  height: 24px;
+  padding: 0 8px;
+  border-radius: var(--n-r-lg);
+  background-color: var(--n-default);
+  color: var(--n-muted);
+  font-family: var(--font-interface);
+  font-size: 12px;
+}
+
+/* Highlight */
+.markdown-rendered mark,
+.cm-s-obsidian span.cm-highlight {
+  padding: 0 2px;
+  border-radius: 3px;
+  color: inherit;
+}
+
+/* Callout as an alert: surface card, colored title */
+.callout,
+.callout:not(.admonition).drop-shadow {
+  background-color: var(--n-surface);
+  box-shadow: var(--n-ring);
+  mix-blend-mode: normal;
+}
+
+.callout-title {
+  gap: 10px;
+  color: color-mix(in oklab, var(--callout-color) 75%, var(--n-fg) 25%);
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.callout-content {
+  color: var(--n-muted);
+  font-size: 14px;
+}
+
+.callout-title + .callout-content {
+  margin-top: 4px;
+}
+
+.callout .callout-content {
+  overflow: auto hidden;
+}
+
+.callout .callout-content > :first-child {
+  margin-block-start: 0;
+}
+
+.callout .callout-content > p:last-of-type,
+.callout .callout-content > :last-child {
+  margin-block-end: 0;
+}
+
+/* Table: filled header with rounded ends, hairlines between rows */
+:is(.markdown-rendered, .markdown-source-view.mod-cm6 .cm-table-widget) table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+:is(.markdown-rendered, .markdown-source-view.mod-cm6 .cm-table-widget) th {
+  padding: 8px 14px;
+  font-size: 0.82em;
+  text-align: start;
+}
+
+:is(.markdown-rendered, .markdown-source-view.mod-cm6 .cm-table-widget) th:first-child {
+  border-radius: var(--n-r-xl) 0 0 var(--n-r-xl);
+}
+
+:is(.markdown-rendered, .markdown-source-view.mod-cm6 .cm-table-widget) th:last-child {
+  border-radius: 0 var(--n-r-xl) var(--n-r-xl) 0;
+}
+
+:is(.markdown-rendered, .markdown-source-view.mod-cm6 .cm-table-widget) th:only-child {
+  border-radius: var(--n-r-xl);
+}
+
+:is(.markdown-rendered, .markdown-source-view.mod-cm6 .cm-table-widget) td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--n-separator);
+}
+
+:is(.markdown-rendered, .markdown-source-view.mod-cm6 .cm-table-widget) tbody tr:last-child td {
+  border-bottom-color: transparent;
+}
+
+/* Task list */
+.markdown-rendered input.task-list-item-checkbox,
+.markdown-source-view.mod-cm6 input.task-list-item-checkbox {
+  --checkbox-size: 16px;
+}
+
+/* Blockquote, rule, embeds */
+.markdown-rendered blockquote {
+  padding-inline-start: 16px;
+}
+
+.markdown-rendered hr {
+  border-top-width: 1px;
+}
+
+.internal-embed.is-loaded:not(.image-embed) {
+  border-radius: 0;
+}
+
+/* Properties */
+.metadata-container {
+  --metadata-label-font-size: 13px;
+  --metadata-input-font-size: 13px;
+}
+
+/* Live preview clips outer rings horizontally: draw card rings inset. */
+.markdown-rendered pre,
+.markdown-source-view.mod-cm6 .cm-preview-code-block pre,
+.callout,
+.callout:not(.admonition).drop-shadow {
+  box-shadow: inset 0 0 0 1px var(--n-border);
+}
+
+.markdown-source-view.mod-cm6 .cm-line[class~="HyperMD-codeblock"] {
+  box-shadow: inset 1px 0 var(--n-border), inset -1px 0 var(--n-border);
+}
+
+.markdown-source-view.mod-cm6 .cm-line[class~="HyperMD-codeblock-begin"] {
+  box-shadow: inset 1px 0 var(--n-border), inset -1px 0 var(--n-border), inset 0 1px var(--n-border);
+}
+
+.markdown-source-view.mod-cm6 .cm-line[class~="HyperMD-codeblock-end"] {
+  box-shadow: inset 1px 0 var(--n-border), inset -1px 0 var(--n-border), inset 0 -1px var(--n-border);
+}

@@ -1,0 +1,65 @@
+/* Button — pill; secondary by default, one solid accent for the call to action */
+
+button:not(.clickable-icon) {
+  --text-color: var(--n-secondary-fg);
+
+  padding: 0 14px;
+  border: 0;
+  box-shadow: none;
+  font-weight: 500;
+  transition: background-color 100ms ease-out, transform 250ms var(--n-ease);
+}
+
+button:focus-visible {
+  box-shadow: var(--n-focus-ring);
+}
+
+button.mod-cta {
+  --text-color: var(--n-accent-fg);
+}
+
+button.mod-cta:focus-visible {
+  box-shadow: var(--n-focus-ring);
+}
+
+button:not(.clickable-icon):hover {
+  box-shadow: none;
+}
+
+button:not(.clickable-icon):active:not([disabled]) {
+  transform: scale(0.97);
+}
+
+button[disabled], button[aria-disabled="true"] {
+  opacity: 0.5;
+}
+
+button.mod-warning,
+button.mod-destructive.mod-cta {
+  --text-color: var(--n-danger-fg);
+}
+
+button.mod-destructive:not(.mod-cta) {
+  --text-color: var(--n-danger);
+
+  background-color: var(--n-danger-soft);
+}
+
+button.mod-muted {
+  --text-color: var(--n-tertiary-fg);
+
+  background-color: var(--n-tertiary);
+}
+
+button.mod-muted:hover {
+  background-color: var(--n-tertiary-hover);
+}
+
+/* Icon button: ghost, round */
+.clickable-icon {
+  transition: background-color 100ms ease-out, color 100ms ease-out;
+}
+
+.clickable-icon:focus-visible {
+  box-shadow: var(--n-focus-ring);
+}
