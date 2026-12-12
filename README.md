@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/assets/icon/favicon.svg" width="112" height="112" alt="Niltavi" />
+
 # Niltavi
 
 *A calm paper-and-ink theme for Obsidian.*
