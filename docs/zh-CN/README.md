@@ -2,7 +2,7 @@
 
 <img src="../assets/icon/favicon.svg" width="112" height="112" alt="Niltavi" />
 
-# Niltavi
+# Niltavi Theme for Obsidian
 
 *一款安静的纸墨风格 Obsidian 主题。*
 
