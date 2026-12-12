@@ -6,7 +6,7 @@
 
 *一款安静的纸墨风格 Obsidian 主题。*
 
-[开始使用](getting-started.md) · [English](../../README.md)
+[安装](https://community.obsidian.md/themes/niltavi) · [开始使用](getting-started.md) · [English](../../README.md)
 
 </div>
 

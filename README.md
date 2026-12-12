@@ -6,7 +6,7 @@
 
 *A calm paper-and-ink theme for Obsidian.*
 
-[Getting started](docs/en/getting-started.md) · [简体中文](docs/zh-CN/README.md)
+[Install](https://community.obsidian.md/themes/niltavi) · [Getting started](docs/en/getting-started.md) · [简体中文](docs/zh-CN/README.md)
 
 </div>
 
