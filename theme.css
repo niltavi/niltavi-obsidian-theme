@@ -1219,22 +1219,17 @@ body:not(.is-phone) .vertical-tab-nav-item.is-active {
 
 /* Note content */
 
-/* Links: quiet underline */
+/* Links: underline set a little below the text */
 .markdown-rendered a,
 .cm-s-obsidian span.cm-hmd-internal-link .cm-underline,
 .cm-s-obsidian span.cm-link .cm-underline,
 .cm-s-obsidian span.cm-url .cm-underline {
-  text-decoration-color: color-mix(in oklab, var(--n-link) 35%, transparent);
   text-underline-offset: 3px;
-  transition: color 150ms var(--n-ease), text-decoration-color 150ms var(--n-ease);
+  transition: color 150ms var(--n-ease);
 }
 
 a:focus-visible {
   box-shadow: inset var(--n-focus-ring);
-}
-
-.markdown-rendered a:hover {
-  text-decoration-color: currentcolor;
 }
 
 /* Chip */
