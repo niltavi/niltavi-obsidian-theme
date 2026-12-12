@@ -15,6 +15,8 @@ Niltavi is an Obsidian theme that applies the [Niltavi UI](https://github.com/ni
 | `scripts/build.mjs` | Joins the parts in order into `theme.css` |
 | `scripts/install.mjs` | Builds and copies the theme into a vault |
 | `version-bump.mjs` | Writes the package version to `manifest.json` and `versions.json` |
+| `docs/assets/brand/` | The approved symbol: the original print, and the filled and outline tracings made by `scripts/vectorize_logo.py` |
+| `docs/assets/icon/` | The icon set, generated from the filled symbol by `scripts/generate_icons.py` |
 
 ## Change the theme
 

@@ -15,6 +15,8 @@ Niltavi 是一款 Obsidian 主题，把 [Niltavi UI](https://github.com/niltavi/
 | `scripts/build.mjs` | 按顺序把各部分拼成 `theme.css` |
 | `scripts/install.mjs` | 构建并复制到某个库 |
 | `version-bump.mjs` | 把包版本写进 `manifest.json` 和 `versions.json` |
+| `docs/assets/brand/` | 已确认的标志：原始印样，以及 `scripts/vectorize_logo.py` 描出的实心版和描边版 |
+| `docs/assets/icon/` | 图标全套，由 `scripts/generate_icons.py` 从实心标志生成 |
 
 ## 修改主题
 
