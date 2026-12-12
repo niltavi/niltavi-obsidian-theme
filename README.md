@@ -12,9 +12,9 @@
 
 ---
 
-Niltavi brings the look of [Niltavi UI](https://ui.niltavi.com/) to Obsidian: warm paper, forest ink, and one blue accent, in light and dark. Buttons are pills, fields and menus have soft corners, and callouts, code blocks, dialogs, and settings groups are cards with a single hairline and no shadow.
+Niltavi brings the look of [Niltavi UI](https://ui.niltavi.com/) to Obsidian: warm paper, forest-green ink, and the bright blue of the small niltava.
 
-The theme covers the editor, Reading view, sidebars, tabs, settings, menus, the command palette, search, Bases, and Canvas. It includes the DM Sans typeface and loads nothing from the network.
+The theme covers the editor, Reading view, sidebars, tabs, settings, menus, the command palette, search, Bases, and Canvas.
 
 <br />
 
