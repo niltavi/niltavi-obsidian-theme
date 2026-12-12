@@ -22,10 +22,13 @@ Niltavi 把 [Niltavi UI](https://ui.niltavi.com/) 的样子带进 Obsidian：暖
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/note-dark.png" />
-  <img src="../assets/screenshots/note-light.png" alt="Niltavi 主题下的一篇笔记，包含标题、任务列表、引用、表格、代码块和两个标注" />
-</picture>
+<img src="../assets/screenshots/tour.gif" alt="Niltavi 主题巡览：笔记、表格、快速切换、搜索、Bases、Canvas 和关系图谱的浅色与深色界面" />
+
+<img src="../assets/screenshots/workspace-light.png" alt="浅色模式下的读书笔记，带文件列表和反向链接" />
+
+<img src="../assets/screenshots/workspace-dark.png" alt="深色模式下的项目笔记与 Canvas" />
+
+<img src="../assets/screenshots/bases-and-code.png" alt="Base 表格、带代码块的笔记和关系图谱" />
 
 <br />
 

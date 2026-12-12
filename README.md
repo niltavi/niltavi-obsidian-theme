@@ -22,10 +22,13 @@ The theme covers the editor, Reading view, sidebars, tabs, settings, menus, the 
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/note-dark.png" />
-  <img src="docs/assets/screenshots/note-light.png" alt="A note in the Niltavi theme with a heading, task list, quote, table, code block, and two callouts" />
-</picture>
+<img src="docs/assets/screenshots/tour.gif" alt="A tour of the Niltavi theme: notes, tables, the quick switcher, search, Bases, Canvas, and Graph view in light and dark" />
+
+<img src="docs/assets/screenshots/workspace-light.png" alt="A reading note in light mode with the file explorer and backlinks" />
+
+<img src="docs/assets/screenshots/workspace-dark.png" alt="A project note beside a Canvas in dark mode" />
+
+<img src="docs/assets/screenshots/bases-and-code.png" alt="A Base table beside a note with a code block and Graph view" />
 
 <br />
 
