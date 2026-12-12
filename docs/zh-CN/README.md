@@ -12,6 +12,10 @@
 
 ---
 
+<img src="../assets/screenshots/cover.png" alt="亮蓝色背景上的 Niltavi 主题浅色与深色界面" />
+
+<br />
+
 Niltavi 把 [Niltavi UI](https://ui.niltavi.com/) 的样子带进 Obsidian：暖色纸面、墨绿文字、小仙鹟的翠蓝色。
 
 主题覆盖编辑器、阅读视图、侧边栏、标签页、设置、菜单、命令面板、搜索、Bases 和 Canvas。

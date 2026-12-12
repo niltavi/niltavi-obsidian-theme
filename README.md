@@ -12,6 +12,10 @@
 
 ---
 
+<img src="docs/assets/screenshots/cover.png" alt="The Niltavi theme in light and dark on a bright blue background" />
+
+<br />
+
 Niltavi brings the look of [Niltavi UI](https://ui.niltavi.com/) to Obsidian: warm paper, forest-green ink, and the bright blue of the small niltava.
 
 The theme covers the editor, Reading view, sidebars, tabs, settings, menus, the command palette, search, Bases, and Canvas.
